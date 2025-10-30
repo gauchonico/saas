@@ -18,7 +18,11 @@ export const AVATAR_STYLE = "adventurer-neutral";
 export const CONTACT_EMAIL = "support@ullrai.com";
 export const LEGAL_EMAIL = "legal@ullrai.com";
 export const PRIVACY_EMAIL = "privacy@ullrai.com";
-export const RESEND_EMAIL_FROM = "noreply@mail.ullrai.com";
+// For development, use a domain that's verified with Resend
+// In production, replace with your actual domain and verify it in Resend
+export const RESEND_EMAIL_FROM = process.env.NODE_ENV === 'production' 
+  ? 'noreply@mail.ullrai.com' 
+  : 'onboarding@resend.dev';
 
 // External Links
 export const GITHUB_URL = "https://github.com/ullrai/saas-starter";
